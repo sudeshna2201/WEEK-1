@@ -45,5 +45,9 @@ Welcome to the Wildfire Risk Prediction project! This notebook guides you throug
 - Banner Photo: Unsplash
 
 ---
+## SCREENSHOTS
+<img width="1892" height="950" alt="image" src="https://github.com/user-attachments/assets/b9dc5b4a-0ece-4059-b3ef-db2dbd1641e4" />
+<img width="1912" height="981" alt="image" src="https://github.com/user-attachments/assets/e1736a15-236a-4e27-8d62-ce0662e57370" />
 
+---
 > *Empowering climate risk management with data science.*
